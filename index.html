@@ -1,0 +1,582 @@
+<!doctype html>
+<html>
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <style>
+    </style>
+</head>
+
+<body class="font-[Open_sans]">
+    <header
+        class="bg-[#f7f7f7] border border-[#ebebeb] h-[40px] hidden md:flex justify-between items-center text-[rgba(0,0,0,0.3)]">
+        <div class="flex text-[12px] font-[600]">
+            <div
+                class="px-[30px] border border-[#ebebeb] h-[40px] flex items-center hover:text-[#1b1b1b] duration-[500ms]">
+                <a href="tel:+443003030266" class="outline-none">PHONE: <span>+44 300 303 0266</span></a>
+            </div>
+            <div
+                class="px-[30px] border border-[#ebebeb] h-[40px] flex items-center border-l-0 hover:text-[#1b1b1b] duration-[500ms]">
+                <a href="mailto:info@clever.com" class="outline-none">EMAIL: <span>info@clever.com</span></a>
+            </div>
+        </div>
+        <div class="flex">
+            <p class="text-[12px] px-[20px] leading-[40px]">FOLLOW US</p>
+            <ul class="flex text-[14px]">
+                <li class="px-[20px] leading-[40px] hover:text-[#1b1b1b] duration-[500ms] border border-[#ebebeb]">
+                    <a href="#!" target="_blank" rel="noopener noreferrer">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+                </li>
+                <li class="px-[20px] leading-[40px] hover:text-[#1b1b1b] duration-[500ms] border border-[#ebebeb]">
+                    <a href="#!" target="_blank" rel="noopener noreferrer">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+                </li>
+                <li class="px-[20px] leading-[40px] hover:text-[#1b1b1b] duration-[500ms] border border-[#ebebeb]">
+                    <a href="#!" target="_blank" rel="noopener noreferrer">
+                        <i class="fa-brands fa-twitter"></i>
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </header>
+
+    <nav
+        class="w-full h-[80px] bg-white flex items-center justify-between px-[20px] md:px-[30px] border-b border-[#ebebeb]">
+
+        <div class="logo">
+            <a href="#" class="text-[24px] font-[800] text-[#1b1b1b] tracking-[1px] uppercase">
+                Clever
+            </a>
+        </div>
+
+        <ul class="hidden lg:flex gap-[25px] lg:ml-[400px]">
+            <li><a href="#" class="text-[13px] font-[600] text-[#606060] hover:text-[#3762f0] duration-300">Home</a>
+            </li>
+            <li><a href="#" class="text-[13px] font-[600] text-[#606060] hover:text-[#3762f0] duration-300">Pages</a>
+            </li>
+            <li><a href="#" class="text-[13px] font-[600] text-[#606060] hover:text-[#3762f0] duration-300">Courses</a>
+            </li>
+            <li><a href="#"
+                    class="text-[13px] font-[600] text-[#606060] hover:text-[#3762f0] duration-300">Instructors</a></li>
+            <li><a href="#" class="text-[13px] font-[600] text-[#606060] hover:text-[#3762f0] duration-300">Blog</a>
+            </li>
+            <li><a href="#" class="text-[13px] font-[600] text-[#606060] hover:text-[#3762f0] duration-300">Contact</a>
+            </li>
+        </ul>
+
+        <div class="hidden md:flex items-center">
+
+            <div class="flex items-center border border-[#ebebeb] rounded-[4px] h-[40px] w-[180px] px-[12px] mr-[20px]">
+                <i class="fa-solid fa-magnifying-glass text-[#1b1b1b] text-[12px] mr-[8px]"></i>
+                <input type="text" placeholder="Search"
+                    class="w-full outline-none text-[13px] text-[#606060] bg-transparent">
+            </div>
+
+            <a href="#"
+                class="text-[#3762f0] font-[700] text-[13px] uppercase mr-[15px] hover:text-[#284bd6] duration-300">
+                Register
+            </a>
+
+            <a href="#"
+                class="bg-[#e6eaff] text-[#3762f0] font-[700] text-[12px] h-[40px] px-[25px] flex items-center rounded-[4px] uppercase hover:bg-[#3762f0] hover:text-white duration-300">
+                Login
+            </a>
+
+        </div>
+
+        <div class="md:hidden">
+            <a href="#" class="text-[#3762f0] font-[700] text-[13px] uppercase">Login</a>
+        </div>
+
+    </nav>
+
+    <section
+        class="w-full h-[400px] bg-[url('https://preview.colorlib.com/theme/clever/img/bg-img/bg1.jpg.webp')] bg-cover bg-center relative">
+
+        <div class="bg-[rgba(0,0,0,0.2)] absolute inset-0"></div>
+
+        <div class="w-full h-full flex flex-col justify-center items-center relative z-10 px-4 text-center">
+
+            <h2 class="text-white text-[30px] md:text-[40px] font-[700] mb-[30px] drop-shadow-md">
+                Let's Study Together
+            </h2>
+
+            <button
+                class="inline-block min-w-[160px] h-[40px] bg-[#3762f0] font-[600] uppercase tracking-[1px] text-[14px] text-white border border-transparent rounded-[6px] px-[30px] leading-[40px] text-center duration-[300ms] hover:bg-[#284bd6] cursor-pointer active:scale-95">
+                Get Started
+            </button>
+
+        </div>
+    </section>
+
+
+    <section class="py-20 px-4">
+        <div class="max-w-6xl mx-auto flex flex-wrap justify-center gap-8 text-center">
+
+            <div
+                class="flex flex-col items-center border border-[#ebebeb] p-7 rounded-[6px] hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 cursor-pointer bg-white w-full sm:w-auto">
+                <div class="mb-4">
+                    <img src="https://preview.colorlib.com/theme/clever/img/core-img/docs.png.webp" alt=""
+                        class="max-w-full h-auto">
+                </div>
+                <h2 class="text-[36px] text-[#3762f0] mb-[5px] font-bold">1912</h2>
+                <h5 class="text-[rgba(0,0,0,0.8)] font-bold leading-[1.3]">Success Stories</h5>
+            </div>
+
+            <div
+                class="flex flex-col items-center border border-[#ebebeb] p-7 rounded-[6px] hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 cursor-pointer bg-white w-full sm:w-auto">
+                <div class="mb-4">
+                    <img src="https://preview.colorlib.com/theme/clever/img/core-img/star.png" alt=""
+                        class="max-w-full h-auto">
+                </div>
+                <h2 class="text-[36px] text-[#3762f0] mb-[5px] font-bold">123</h2>
+                <h5 class="text-[rgba(0,0,0,0.8)] font-bold leading-[1.3]">Dedicated Tutors</h5>
+            </div>
+
+            <div
+                class="flex flex-col items-center border border-[#ebebeb] p-7 rounded-[6px] hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 cursor-pointer bg-white w-full sm:w-auto">
+                <div class="mb-4">
+                    <img src="https://preview.colorlib.com/theme/clever/img/core-img/events.png" alt=""
+                        class="max-w-full h-auto">
+                </div>
+                <h2 class="text-[36px] text-[#3762f0] mb-[5px] font-bold">89</h2>
+                <h5 class="text-[rgba(0,0,0,0.8)] font-bold leading-[1.3]">Scheduled Events</h5>
+            </div>
+
+            <div
+                class="flex flex-col items-center border border-[#ebebeb] p-7 rounded-[6px] hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 cursor-pointer bg-white w-full sm:w-auto">
+                <div class="mb-4">
+                    <img src="https://preview.colorlib.com/theme/clever/img/core-img/earth.png" alt=""
+                        class="max-w-full h-auto">
+                </div>
+                <h2 class="text-[36px] text-[#3762f0] mb-[5px] font-bold">56</h2>
+                <h5 class="text-[rgba(0,0,0,0.8)] font-bold leading-[1.3]">Available Courses</h5>
+            </div>
+
+        </div>
+    </section>
+
+    <section
+        class="w-full py-[80px] bg-[#fdfdfd] bg-[url('https://preview.colorlib.com/theme/clever/img/core-img/texture.png.webp')] px-4">
+
+        <h3 class="text-[30px] font-[700] text-center mb-[50px] text-[rgba(0,0,0,0.8)] leading-[1.3]">Popular Online
+            Courses
+        </h3>
+
+        <div class="flex flex-wrap justify-center gap-[30px]">
+
+            <div
+                class="w-full max-w-[340px] bg-white rounded-[6px] shadow-lg overflow-hidden group hover:shadow-2xl hover:-translate-y-2 transition-all duration-300">
+                <div class="overflow-hidden">
+                    <img src="https://preview.colorlib.com/theme/clever/img/bg-img/c1.jpg" alt="English Grammar"
+                        class="w-full h-auto duration-500 group-hover:scale-110">
+                </div>
+
+                <div class="px-[20px] py-[25px]">
+                    <h4 class="text-[24px] text-[rgba(0,0,0,0.8)] font-[700] leading-[1.3]">English Grammar</h4>
+                    <div class="flex items-center gap-[10px] text-[14px] mb-[15px] text-[rgba(0,0,0,0.4)]">
+                        <span class="hover:text-[#3762f0] cursor-pointer duration-300">Sarah Parker</span>
+                        <i class="fa-solid fa-circle text-[4px]"></i>
+                        <span class="hover:text-[#3762f0] cursor-pointer duration-300">Art & Design</span>
+                    </div>
+                    <p class=" font-[Raleway] text-[14px] text-[#606060] leading-[1.8]">Lorem ipsum dolor sit amet,
+                        consectetur
+                        adipiscing elit. Fusce enim nulla, mollis eu metus in,
+                        sagittis.
+                    </p>
+                </div>
+                <div class="flex items-center justify-between bg-[#f7f7f7] p-2">
+                    <div class="flex items-center gap-3 text-sm h-full">
+                        <div
+                            class="flex items-center gap-1 pr-2 border-r border-gray-300 h-full text-[rgba(0,0,0,0.3)]">
+                            <i class="fa-solid fa-user text-xs"></i>
+                            <span>10</span>
+                        </div>
+                        <div
+                            class="flex items-center gap-1 pr-2 border-r border-gray-300 h-full text-[rgba(0,0,0,0.3)]">
+                            <i class="fa-solid fa-star text-xs"></i>
+                            <span>4.5</span>
+                        </div>
+                    </div>
+
+                    <button
+                        class="bg-blue-600 text-white font-semibold px-4 py-1.5 rounded-md hover:bg-blue-700 transition text-sm cursor-pointer">
+                        FREE
+                    </button>
+                </div>
+            </div>
+
+            <div
+                class="w-full max-w-[340px] bg-white rounded-[6px] shadow-lg overflow-hidden group hover:shadow-2xl hover:-translate-y-2 transition-all duration-300">
+                <div class="overflow-hidden">
+                    <img src="https://preview.colorlib.com/theme/clever/img/bg-img/c2.jpg.webp" alt="Vocabulary"
+                        class="w-full h-auto duration-500 group-hover:scale-110">
+                </div>
+
+                <div class="px-[20px] py-[25px]">
+                    <h4 class="text-[24px] text-[rgba(0,0,0,0.8)] font-[700] leading-[1.3]">Vocabulary</h4>
+                    <div class="flex items-center gap-[10px] text-[14px] mb-[15px] text-[rgba(0,0,0,0.4)]">
+                        <span class="hover:text-[#3762f0] cursor-pointer duration-300">Sarah Parker</span>
+                        <i class="fa-solid fa-circle text-[4px]"></i>
+                        <span class="hover:text-[#3762f0] cursor-pointer duration-300">Art & Design</span>
+                    </div>
+                    <p class=" font-[Raleway] text-[14px] text-[#606060] leading-[1.8]">Lorem ipsum dolor sit amet,
+                        consectetur
+                        adipiscing elit. Fusce enim nulla, mollis eu metus in,
+                        sagittis.
+                    </p>
+                </div>
+                <div class="flex items-center justify-between bg-[#f7f7f7] p-2">
+                    <div class="flex items-center gap-3 text-sm h-full">
+                        <div
+                            class="flex items-center gap-1 pr-2 border-r border-gray-300 h-full text-[rgba(0,0,0,0.3)]">
+                            <i class="fa-solid fa-user text-xs"></i>
+                            <span>10</span>
+                        </div>
+                        <div
+                            class="flex items-center gap-1 pr-2 border-r border-gray-300 h-full text-[rgba(0,0,0,0.3)]">
+                            <i class="fa-solid fa-star text-xs"></i>
+                            <span>4.5</span>
+                        </div>
+                    </div>
+
+                    <button
+                        class="bg-[#e3d21b] text-white font-semibold px-4 py-1.5 rounded-md hover:bg-[#d4c310] transition text-sm cursor-pointer">
+                        $20
+                    </button>
+                </div>
+            </div>
+
+            <div
+                class="w-full max-w-[340px] bg-white rounded-[6px] shadow-lg overflow-hidden group hover:shadow-2xl hover:-translate-y-2 transition-all duration-300">
+                <div class="overflow-hidden">
+                    <img src="https://preview.colorlib.com/theme/clever/img/bg-img/c3.jpg.webp" alt="Expository writing"
+                        class="w-full h-auto duration-500 group-hover:scale-110">
+                </div>
+
+                <div class="px-[20px] py-[25px]">
+                    <h4 class="text-[24px] text-[rgba(0,0,0,0.8)] font-[700] leading-[1.3]">Expository writing</h4>
+                    <div class="flex items-center gap-[10px] text-[14px] mb-[15px] text-[rgba(0,0,0,0.4)]">
+                        <span class="hover:text-[#3762f0] cursor-pointer duration-300">Sarah Parker</span>
+                        <i class="fa-solid fa-circle text-[4px]"></i>
+                        <span class="hover:text-[#3762f0] cursor-pointer duration-300">Art & Design</span>
+                    </div>
+                    <p class=" font-[Raleway] text-[14px] text-[#606060] leading-[1.8]">Lorem ipsum dolor sit amet,
+                        consectetur
+                        adipiscing elit. Fusce enim nulla, mollis eu metus in,
+                        sagittis.
+                    </p>
+                </div>
+                <div class="flex items-center justify-between bg-[#f7f7f7] p-2">
+                    <div class="flex items-center gap-3 text-sm h-full">
+                        <div
+                            class="flex items-center gap-1 pr-2 border-r border-gray-300 h-full text-[rgba(0,0,0,0.3)]">
+                            <i class="fa-solid fa-user text-xs"></i>
+                            <span>10</span>
+                        </div>
+                        <div
+                            class="flex items-center gap-1 pr-2 border-r border-gray-300 h-full text-[rgba(0,0,0,0.3)]">
+                            <i class="fa-solid fa-star text-xs"></i>
+                            <span>4.5</span>
+                        </div>
+                    </div>
+
+                    <button
+                        class="bg-[#e3d21b] text-white font-semibold px-4 py-1.5 rounded-md hover:bg-[#d4c310] transition text-sm cursor-pointer">
+                        $45
+                    </button>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <section class="flex justify-center items-center h-[300px]">
+        <h3 class="text-3xl font-bold text-center w-full max-w-[540px]">
+            The Best Tutors in Town
+        </h3>
+    </section>
+
+
+    <!-- register hissesi -->
+    <section class="p-20 text-[rgba(0,0,0,0.8)] bg-[rgba(214,223,251,0.7)]">
+        <div class="max-w-8xl mx-auto flex flex-col md:flex-row gap-20">
+
+            <div class="md:w-1/2 bg-white p-4 shadow p-8">
+                <h4 class="text-2xl font-bold mb-4">Courses For Free</h4>
+                <form action="#">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-[10px] mb-[10px]">
+                        <input type="text" placeholder="Name"
+                            class="w-full h-[50px] border border-[#ebebeb] px-[20px] rounded-[4px] outline-none text-[14px] text-[#606060] focus:border-[#3762f0] duration-300">
+                        <input type="text" placeholder="Phone"
+                            class="w-full h-[50px] border border-[#ebebeb] px-[20px] rounded-[4px] outline-none text-[14px] text-[#606060] focus:border-[#3762f0] duration-300">
+                        <input type="email" placeholder="Email"
+                            class="w-full h-[50px] border border-[#ebebeb] px-[20px] rounded-[4px] outline-none text-[14px] text-[#606060] focus:border-[#3762f0] duration-300">
+                        <input type="text" placeholder="Site"
+                            class="w-full h-[50px] border border-[#ebebeb] px-[20px] rounded-[4px] outline-none text-[14px] text-[#606060] focus:border-[#3762f0] duration-300">
+                    </div>
+                    <button
+                        class="w-full h-[50px] bg-[#3762f0] text-white font-[700] uppercase rounded-[4px] hover:bg-[#284bd6] duration-300 cursor-pointer tracking-[1px] text-[14px]">
+                        Send Message
+                    </button>
+                </form>
+            </div>
+
+            <div class="md:w-1/2 p-6 flex flex-col justify-between">
+                <div>
+                    <h3 class="text-3xl font-bold mb-4">Register Now</h3>
+                    <p class="text-gray-600 text-sm mb-6 font-[Raleway,sans-serif]">
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi fermentum laoreet elit, sit amet
+                        tincidunt mauris ultrices vitae. Donec bibendum tortor sed mi faucibus vehicula. Sed erat lorem
+                    </p>
+                </div>
+
+                <div class="flex flex-wrap gap-[15px] md:gap-[20px]">
+
+                    <div
+                        class="w-[80px] h-[80px] md:w-[100px] md:h-[100px] bg-[rgba(255,255,255,0.4)] border border-[rgba(255,255,255,0.6)] rounded-[6px] flex flex-col justify-center items-center backdrop-blur-sm">
+                        <span id="days" class="text-[24px] md:text-[30px] font-[700] text-[#3762f0]">00</span>
+                        <span class="text-[14px] md:text-[15px] font-[700] text-[#606060]">Days</span>
+                    </div>
+
+                    <div
+                        class="w-[80px] h-[80px] md:w-[100px] md:h-[100px] bg-[rgba(255,255,255,0.4)] border border-[rgba(255,255,255,0.6)] rounded-[6px] flex flex-col justify-center items-center backdrop-blur-sm">
+                        <span id="hours" class="text-[24px] md:text-[30px] font-[700] text-[#3762f0]">00</span>
+                        <span class="text-[14px] md:text-[15px] font-[700] text-[#606060]">Hours</span>
+                    </div>
+
+                    <div
+                        class="w-[80px] h-[80px] md:w-[100px] md:h-[100px] bg-[rgba(255,255,255,0.4)] border border-[rgba(255,255,255,0.6)] rounded-[6px] flex flex-col justify-center items-center backdrop-blur-sm">
+                        <span id="minutes" class="text-[24px] md:text-[30px] font-[700] text-[#3762f0]">00</span>
+                        <span class="text-[14px] md:text-[15px] font-[700] text-[#606060]">Minutes</span>
+                    </div>
+
+                    <div
+                        class="w-[80px] h-[80px] md:w-[100px] md:h-[100px] bg-[rgba(255,255,255,0.4)] border border-[rgba(255,255,255,0.6)] rounded-[6px] flex flex-col justify-center items-center backdrop-blur-sm">
+                        <span id="seconds" class="text-[24px] md:text-[30px] font-[700] text-[#3762f0]">00</span>
+                        <span class="text-[14px] md:text-[15px] font-[700] text-[#606060]">Seconds</span>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- eventler -->
+
+    <section class="py-[80px] px-4">
+
+        <h3 class="text-[30px] font-[700] leading-[1.3] text-center mb-[50px] text-[rgba(0,0,0,0.8)]">
+            Upcoming events
+        </h3>
+
+        <div class="flex flex-wrap justify-center gap-[30px]">
+
+            <div
+                class="w-full max-w-[340px] bg-white rounded-[6px] shadow-lg overflow-hidden group hover:shadow-2xl hover:-translate-y-2 transition-all duration-300">
+                <div class="relative h-[200px]">
+                    <img src="https://preview.colorlib.com/theme/clever/img/bg-img/e1.jpg"
+                        class="w-full h-full object-cover">
+                    <div class="absolute inset-0 bg-black/40 group-hover:bg-black/30 duration-300"></div>
+
+                    <div
+                        class="absolute top-4 w-full text-center text-white text-[13px] font-[700] uppercase tracking-[1px]">
+                        August 26
+                    </div>
+                    <div class="absolute inset-0 flex items-center justify-center">
+                        <h4 class="text-white text-[24px] font-[700] text-center drop-shadow-md">Networking Day</h4>
+                    </div>
+                </div>
+
+                <div class="flex justify-between items-center bg-white border-t border-[#ebebeb] h-[50px]">
+                    <p class="text-[rgba(0,0,0,0.4)] text-[13px] m-0 pl-[20px] font-[600]">August 26 @ 9:00 am</p>
+                    <button
+                        class="bg-[#e3d21b] text-white text-[16px] font-[700] h-full w-[90px] flex justify-center items-center hover:bg-[#d4c310] transition cursor-pointer">
+                        $45
+                    </button>
+                </div>
+            </div>
+
+            <div
+                class="w-full max-w-[340px] bg-white rounded-[6px] shadow-lg overflow-hidden group hover:shadow-2xl hover:-translate-y-2 transition-all duration-300">
+                <div class="relative h-[200px]">
+                    <img src="https://preview.colorlib.com/theme/clever/img/bg-img/e2.jpg"
+                        class="w-full h-full object-cover">
+                    <div class="absolute inset-0 bg-black/40 group-hover:bg-black/30 duration-300"></div>
+
+                    <div
+                        class="absolute top-4 w-full text-center text-white text-[13px] font-[700] uppercase tracking-[1px]">
+                        August 7
+                    </div>
+                    <div class="absolute inset-0 flex items-center justify-center">
+                        <h4 class="text-white text-[24px] font-[700] text-center drop-shadow-md">Open Doors Day</h4>
+                    </div>
+                </div>
+
+                <div class="flex justify-between items-center bg-white border-t border-[#ebebeb] h-[50px]">
+                    <p class="text-[rgba(0,0,0,0.4)] text-[13px] m-0 pl-[20px] font-[600]">August 7 @ 9:00 am</p>
+                    <button
+                        class="bg-[#3762f0] text-white text-[14px] font-[700] uppercase h-full w-[90px] flex justify-center items-center hover:bg-[#284bd6] transition cursor-pointer">
+                        Free
+                    </button>
+                </div>
+            </div>
+
+            <div
+                class="w-full max-w-[340px] bg-white rounded-[6px] shadow-lg overflow-hidden group hover:shadow-2xl hover:-translate-y-2 transition-all duration-300">
+                <div class="relative h-[200px]">
+                    <img src="https://preview.colorlib.com/theme/clever/img/bg-img/e3.jpg"
+                        class="w-full h-full object-cover">
+                    <div class="absolute inset-0 bg-black/40 group-hover:bg-black/30 duration-300"></div>
+
+                    <div
+                        class="absolute top-4 w-full text-center text-white text-[12px] font-[700] uppercase tracking-[1px]">
+                        August 3
+                    </div>
+                    <div class="absolute inset-0 flex items-center justify-center">
+                        <h4 class="text-white text-[24px] font-[700] text-center drop-shadow-md">Creative Leadership
+                        </h4>
+                    </div>
+                </div>
+
+                <div class="flex justify-between items-center bg-white border-t border-[#ebebeb] h-[50px]">
+                    <p class="text-[rgba(0,0,0,0.4)] text-[13px] m-0 pl-[20px] font-[600]">August 3 @ 9:00 am</p>
+                    <button
+                        class="bg-[#e3d21b] text-white text-[16px] font-[700] h-full w-[90px] flex justify-center items-center hover:bg-[#d4c310] transition cursor-pointer">
+                        $45
+                    </button>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="py-[80px] px-4">
+
+        <h3 class="text-[30px] font-[700] leading-[1.3] text-center mb-[50px] text-[rgba(0,0,0,0.8)]">
+            From Our Blog
+        </h3>
+
+        <div class="flex flex-wrap justify-center gap-[30px]">
+
+            <div
+                class="w-full max-w-[500px] bg-white rounded-[6px] shadow-lg overflow-hidden group hover:shadow-2xl hover:-translate-y-2 transition-all duration-300">
+                <div class="overflow-hidden h-[240px]">
+                    <img src="https://preview.colorlib.com/theme/clever/img/blog-img/1.jpg" alt=""
+                        class="w-full h-full object-cover duration-500 group-hover:scale-110">
+                </div>
+
+                <div class="px-[25px] py-[20px]">
+                    <h4 class="text-[rgba(0,0,0,0.8)] font-[700] text-[20px] mb-[5px]">English Grammer</h4>
+
+                    <div class="flex items-center gap-[10px] text-[14px] text-[rgba(0,0,0,0.4)] mb-[15px]">
+                        <a href="#!" class="hover:text-[#3762f0] duration-300">Sarah Parker</a>
+                        <span class="flex items-center justify-center"><i
+                                class="fa-solid fa-circle text-[4px]"></i></span>
+                        <a href="#!" class="hover:text-[#3762f0] duration-300">Art & Design</a>
+                    </div>
+
+                    <p class="text-[#606060] text-[14px] leading-[1.8]">
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce enim nulla, mollis eu metus in,
+                        sagittis.
+                    </p>
+                </div>
+            </div>
+
+            <div
+                class="w-full max-w-[500px] bg-white rounded-[6px] shadow-lg overflow-hidden group hover:shadow-2xl hover:-translate-y-2 transition-all duration-300">
+                <div class="overflow-hidden h-[240px]">
+                    <img src="https://preview.colorlib.com/theme/clever/img/blog-img/2.jpg" alt=""
+                        class="w-full h-full object-cover duration-500 group-hover:scale-110">
+                </div>
+
+                <div class="px-[25px] py-[20px]">
+                    <h4 class="text-[rgba(0,0,0,0.8)] font-[700] text-[20px] mb-[5px]">English Grammer</h4>
+
+                    <div class="flex items-center gap-[10px] text-[14px] text-[rgba(0,0,0,0.4)] mb-[15px]">
+                        <a href="#!" class="hover:text-[#3762f0] duration-300">Sarah Parker</a>
+                        <span class="flex items-center justify-center"><i
+                                class="fa-solid fa-circle text-[4px]"></i></span>
+                        <a href="#!" class="hover:text-[#3762f0] duration-300">Art & Design</a>
+                    </div>
+
+                    <p class="text-[#606060] text-[14px] leading-[1.8]">
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce enim nulla, mollis eu metus in,
+                        sagittis.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+    <footer class="w-full bg-[#1f1f1f]">
+
+        <div class="py-[40px] flex flex-col items-center text-center border-b border-[rgba(255,255,255,0.1)]">
+
+            <a href="#" class="mb-[20px] inline-block">
+                <img src="https://preview.colorlib.com/theme/clever/img/core-img/logo2.png.webp" alt="Logo">
+            </a>
+
+            <p class="text-[12px] text-[rgba(255,255,255,0.3)] font-[Raleway]">
+                Copyright © 2025 All rights reserved | This template is made with
+                <i class="fa-regular fa-heart text-[#3762f0]" aria-hidden="true"></i> by
+                <a href="https://colorlib.com" target="_blank" class="hover:text-white duration-300">Colorlib</a>
+            </p>
+        </div>
+
+        <div
+            class="hidden md:flex h-[40px] justify-between items-center text-[rgba(255,255,255,0.3)] text-[12px] font-[600]">
+
+            <div class="flex h-full">
+                <div
+                    class="px-[30px] h-full flex items-center border-r border-[rgba(255,255,255,0.1)] hover:text-white duration-300">
+                    <a href="tel:+443003030266" class="outline-none">PHONE: <span>+44 300 303 0266</span></a>
+                </div>
+                <div
+                    class="px-[30px] h-full flex items-center border-r border-[rgba(255,255,255,0.1)] hover:text-white duration-300">
+                    <a href="mailto:info@clever.com" class="outline-none">EMAIL: <span>info@clever.com</span></a>
+                </div>
+            </div>
+
+            <div class="flex h-full items-center">
+                <p class="px-[20px]">FOLLOW US</p>
+                <ul class="flex h-full">
+                    <li
+                        class="w-[50px] h-full flex justify-center items-center border-l border-[rgba(255,255,255,0.1)] hover:text-white duration-300 cursor-pointer">
+                        <a href="#!"><i class="fa-brands fa-facebook-f"></i></a>
+                    </li>
+                    <li
+                        class="w-[50px] h-full flex justify-center items-center border-l border-[rgba(255,255,255,0.1)] hover:text-white duration-300 cursor-pointer">
+                        <a href="#!"><i class="fa-brands fa-instagram"></i></a>
+                    </li>
+                    <li
+                        class="w-[50px] h-full flex justify-center items-center border-l border-[rgba(255,255,255,0.1)] hover:text-white duration-300 cursor-pointer">
+                        <a href="#!"><i class="fa-brands fa-twitter"></i></a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
